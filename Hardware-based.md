@@ -3,6 +3,10 @@
 - [Futura Elettronica GSM/GPS Shield V2](https://www.futurashop.it/index.php?route=product/product&filter_name=gsm+shield&product_id=334);
 - [SIMCOM908 GSM/GPS Module for the GSM/GPS Shield with breackout board by Futura V2](https://www.futurashop.it/index.php?route=product/product&filter_name=sim908&product_id=4022);
 - [NTX2 Radio Transmitter](http://www.radiometrix.com/content/ntx2).
-- [DS18B20 temperature sensor](http://www.adafruit.com/product/374);
+- [DS18B20 temperature sensor](https://www.futurashop.it/index.php?route=product/product&filter_name=ds18b20&product_id=482);
 - [DHT22 humidity sensor](http://www.adafruit.com/products/385);
 - [MPL115A2 atmospheric pressure sensor](http://www.adafruit.com/products/992);
+- [Piezo Acoustic Siren](http://www.futurashop.it/index.php?route=product/product&filter_name=piezo+sirena&product_id=1252);
+- Led Red;
+- [6 x 1,5 V AA Camelion Battery (2600 mAh)](https://www.futurashop.it/index.php?route=product/product&path=4005_3035_730&product_id=1273): used for Arduino;
+- [2 x 9 V Camelion (500 mAh)](https://www.futurashop.it/index.php?route=product/product&path=4005_3035_732&product_id=1260): dedicated for the Piezo Acoustic Siren;
