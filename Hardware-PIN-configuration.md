@@ -1,0 +1,8 @@
+- NTX2 Radio Transmitter = PIN 2;
+- DS18B20 temperature sensor = PIN 3;
+- DHT22 humidity sensor = PIN 4;
+- LED status = PIN 5;
+- Acoustic siren = PIN 6;
+- Futura Elettronica SD Shield = PIN 9;
+- Futura Elettronica GSM/GPS Shield = Serial1 (TX1 = 18 | RX1 = 19);
+- MPL115A2 atmospheric pressure sensor = SDA/SCL;
