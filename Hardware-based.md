@@ -1,0 +1,8 @@
+- [Arduino Mega 2560](http://arduino.cc/en/Main/ArduinoBoardMega2560);
+- [Futura Elettronica SD Shield](https://www.futurashop.it/index.php?route=product/product&filter_name=arduino+sd&page=2&product_id=4723);
+- [Futura Elettronica GSM/GPS Shield V2](https://www.futurashop.it/index.php?route=product/product&filter_name=gsm+shield&product_id=334);
+- [SIMCOM908 GSM/GPS Module for the GSM/GPS Shield with breackout board by Futura V2](https://www.futurashop.it/index.php?route=product/product&filter_name=sim908&product_id=4022);
+- [NTX2 Radio Transmitter](http://www.radiometrix.com/content/ntx2).
+- [DS18B20 temperature sensor](http://www.adafruit.com/product/374);
+- [DHT22 humidity sensor](http://www.adafruit.com/products/385);
+- [MPL115A2 atmospheric pressure sensor](http://www.adafruit.com/products/992);
