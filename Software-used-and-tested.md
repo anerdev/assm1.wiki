@@ -1,3 +1,5 @@
+This is the list of the software used and tested.
+
 - Arduino IDE = [version 1.0](http://arduino.cc/en/Main/OldSoftwareReleases);
 - OneWire = [version undefined](http://playground.arduino.cc/Learning/OneWire);
 - SdFatLib = [version 20130629](https://code.google.com/p/sdfatlib/);
