@@ -8,5 +8,5 @@
 - [MPL115A2 atmospheric pressure sensor](http://www.adafruit.com/products/992);
 - [Piezo Acoustic Siren](http://www.futurashop.it/index.php?route=product/product&filter_name=piezo+sirena&product_id=1252);
 - Led Red;
-- [6 x 1,5 V AA Camelion Battery (2600 mAh)](https://www.futurashop.it/index.php?route=product/product&path=4005_3035_730&product_id=1273): used for Arduino;
+- [6 x 1,5 V AA Camelion Battery (2600 mAh)](https://www.futurashop.it/index.php?route=product/product&path=4005_3035_730&product_id=1273): as power source;
 - [2 x 9 V Camelion (500 mAh)](https://www.futurashop.it/index.php?route=product/product&path=4005_3035_732&product_id=1260): dedicated for the Piezo Acoustic Siren;
